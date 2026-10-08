@@ -1,0 +1,13 @@
+# All files in /privates
+/privates/**/*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE / autres éditeurs
+.idea/
+.vscode/
+!.vscode/launch.json
+.cursor/ 
+*.swp
